@@ -1,0 +1,19 @@
+{
+  "name": "person-outliner",
+  "version": "1.0.0",
+  "description": "人物自动勾选系统 - YOLO + OpenCV 人物分割工具",
+  "builtin-baseline": "40f3c709db80acf154ac4b17a1f83c564ebd022e",
+  "dependencies": [
+    {
+      "name": "opencv",
+      "default-features": false,
+      "features": ["dnn", "jpeg", "png"]
+    },
+    "glfw3",
+    {
+      "name": "imgui",
+      "features": ["opengl3-binding", "glfw-binding"]
+    },
+    "nlohmann-json"
+  ]
+}

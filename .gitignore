@@ -1,0 +1,30 @@
+# 编译产物（每个人可以自己编译）
+build/
+*.exe
+*.obj
+*.o
+*.pdb
+
+# vcpkg 安装的库（通过 vcpkg.json 声明即可）
+vcpkg_installed/
+
+# AI 模型文件（太大，单独下载）
+models/*.onnx
+models/*.pt
+
+# 用户数据（本地独有）
+勾选人物导出/*
+!勾选人物导出/.gitkeep
+feedback_data/*
+!feedback_data/.gitkeep
+
+# IDE 临时文件
+.vs/
+.vscode/
+*.user
+*.suo
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
